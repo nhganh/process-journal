@@ -1,0 +1,15 @@
+/* Content is visible by default. CSS animation never blocks reading. */
+@keyframes title-in { from { opacity: 0; transform: translateY(24px); } to { opacity: 1; transform: translateY(0); } }
+@keyframes graphic-in { from { opacity: 0; translate: 0 12px; } to { opacity: 1; translate: 0 0; } }
+@keyframes chapter-in { from { opacity: 0; transform: translateY(12px); } to { opacity: 1; transform: translateY(0); } }
+[data-entrance="landing"] [data-title-line] { animation: title-in 420ms var(--ease-out) both; animation-delay: calc(100ms + var(--line-index, 0) * 140ms); }
+[data-entrance="landing"] [data-hero-support] { animation: graphic-in 300ms var(--ease-out) 500ms both; }
+[data-entrance="chapter"] [data-title-line] { animation: chapter-in 300ms var(--ease-out) both; animation-delay: calc(60ms + var(--line-index, 0) * 100ms); }
+[data-entrance="chapter"] [data-hero-support] { animation: graphic-in 220ms var(--ease-out) 380ms both; }
+[data-reveal].is-revealed { animation: graphic-in 320ms var(--ease-out) both; }
+@media (prefers-reduced-motion: reduce) {
+  [data-entrance] [data-title-line], [data-entrance] [data-hero-support], [data-reveal].is-revealed { animation: none !important; }
+}
+:root[data-view="reading"] [data-entrance] [data-title-line],
+:root[data-view="reading"] [data-entrance] [data-hero-support],
+:root[data-view="reading"] [data-reveal].is-revealed { animation: none; }
