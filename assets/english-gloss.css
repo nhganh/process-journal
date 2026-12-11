@@ -1,0 +1,40 @@
+/* 075: English reading aids, original Vietnamese labels retained. */
+.en-gloss{display:block;font:400 .72em/1.5 'Be Vietnam Pro',Arial,sans-serif;letter-spacing:0;word-spacing:normal;text-transform:none;color:inherit;opacity:.86;white-space:normal;overflow-wrap:break-word;margin:.22em 0 .35em}
+html:not([lang=en]) .en-gloss{display:none!important}
+.sa-card h3 .en-gloss{font-size:.55em;min-height:0;font-weight:400}
+.en-gloss-crumb{display:inline;font-size:.82em;margin-inline:.3em}
+.folder .front strong .en-gloss-folder{font-size:.36em;line-height:1.35;margin-top:.35em}
+.project-hero h1 .en-gloss-hero{font-size:.19em;line-height:1.4;letter-spacing:0;margin-top:.18em;animation:none}
+.research-card strong .en-gloss{font-size:.65em;margin:0;line-height:1.3}
+.welcome h2 .en-gloss-nickname{font-size:.13em!important;line-height:1.4;margin:0}
+.sp-mini .en-gloss{font-size:11px;margin:0;color:#f5f5f0}
+.sp-library .en-gloss,.sa-panel .en-gloss{font-size:12px;margin:0}
+@media(max-width:599px){.project-hero h1 .en-gloss-hero{font-size:.18em}.en-gloss-crumb{display:block}.folder .front strong .en-gloss-folder{font-size:.36em}}
+
+/* 076: folder card gloss cleanup + safer title wrapping. */
+.folder .front{overflow:hidden}
+.folder .front strong{display:block;max-width:100%;overflow-wrap:anywhere;word-break:normal}
+.folder .front strong .en-gloss-folder{display:block;max-width:100%;font-size:.3em;line-height:1.28;margin-top:.32em;opacity:.9}
+@media(max-width:599px){.folder .front strong .en-gloss-folder{font-size:.31em;line-height:1.24}}
+
+/* 077 — editorial wrapping and mobile cultural labels. */
+:where(h1,h2,h3,h4,h5,h6,.en-gloss,.chapter-tile h3,.folder .front small){text-wrap:balance;word-break:normal}
+:where(p,li,figcaption,dd,blockquote){text-wrap:pretty;orphans:2;widows:2}
+@media(max-width:599px){
+.folder.fmp .front{padding:5.5cqw 7cqw;gap:2cqw;justify-content:flex-start}
+.folder.fmp .front strong{font-size:10.5cqw;line-height:1.22;letter-spacing:0;overflow-wrap:normal}
+.folder.fmp .front strong .en-gloss-folder{font-size:clamp(9px,4.6cqw,13px);line-height:1.35;margin:.35em 0 0;text-wrap:balance}
+.folder.fmp .front small{font-size:clamp(8px,3.8cqw,11px);line-height:1.25}
+.folder.fmp .front>small:last-child{margin-top:auto}
+.project-hero.fmp{display:grid;grid-template-columns:minmax(0,1fr) minmax(0, .42fr);gap:14px 12px;align-items:center;min-height:0;padding:20px;aspect-ratio:auto}
+.project-hero.fmp .hero-meta,.project-hero.fmp h1,.project-hero.fmp .hero-foot{grid-column:1/-1;position:static;max-width:100%}
+.project-hero.fmp h1{font-size:clamp(32px,14cqw,72px);line-height:1.18;letter-spacing:0;word-spacing:.025em;overflow-wrap:normal}
+.project-hero.fmp h1 .en-gloss-hero{font-size:clamp(12px,3.5cqw,17px);line-height:1.45;margin-top:8px}
+.project-hero.fmp .project-tag{position:static;grid-column:1;grid-row:3;line-height:1.5;align-self:end}
+.project-hero.fmp .research-card{position:static;grid-column:2;grid-row:3/5;width:100%;height:auto;min-width:0;rotate:4deg;padding:9px;gap:6px;justify-content:start}
+.project-hero.fmp .research-card strong{font-size:clamp(8px,2.5cqw,12px);line-height:1.35;letter-spacing:0;text-wrap:balance}
+.project-hero.fmp .research-card .en-gloss{font-size:9px;line-height:1.35}
+.project-hero.fmp .research-card small{font-size:8px;line-height:1.3;text-wrap:balance;overflow-wrap:normal}
+.project-hero.fmp .chapter-count{position:static;grid-column:1;grid-row:4;justify-self:start;line-height:1.4;text-wrap:balance}
+.project-hero.fmp .hero-foot{font-size:10px;line-height:1.4}
+}

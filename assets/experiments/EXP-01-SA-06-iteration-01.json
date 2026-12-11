@@ -1,0 +1,26 @@
+{
+  "experiment": "EXP-01",
+  "sonic_id": "SA-06",
+  "iteration": 1,
+  "student_selection": {
+    "weight": 700,
+    "emphasis": "Bến Tre",
+    "proposed_gap_px": 38
+  },
+  "student_reflection": {
+    "reason": "Dừa có ở nhiều nơi nhưng khi nhắc đến dừa, tôi liên tưởng nổi bật đến Bến Tre.",
+    "legibility": "Rõ ràng, dễ đọc",
+    "rhythm": "Thể hiện được một phần",
+    "next_iteration": null
+  },
+  "acoustic_validation": null,
+  "font_rendering_verified": false,
+  "ai_assisted_next_test": {
+    "gap_px": [
+      20,
+      38,
+      56
+    ],
+    "status": "proposed"
+  }
+}

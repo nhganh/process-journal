@@ -1,0 +1,24 @@
+{
+  "schema_version": 1,
+  "study": "EXP-E",
+  "iteration": 1,
+  "status": "personal design review, not audience testing",
+  "reviews": [
+    {
+      "case_id": "SA–06",
+      "choice": "revise",
+      "reflection_vi": "poster rời rạc chưa thể hiện được rõ sự liên kết giữa thử nghiệm và poster"
+    },
+    {
+      "case_id": "A04",
+      "choice": "revise",
+      "reflection_vi": "poster rời rạc chưa thể hiện được rõ sự liên kết giữa thử nghiệm và poster"
+    },
+    {
+      "case_id": "SA–08",
+      "choice": "revise",
+      "reflection_vi": "poster rời rạc chưa thể hiện được rõ sự liên kết giữa thử nghiệm và poster"
+    }
+  ],
+  "iteration_02_status": "proposed; not approved"
+}

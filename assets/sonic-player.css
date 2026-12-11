@@ -1,0 +1,23 @@
+.sp-library,.sp-evidence{font-family:'Be Vietnam Pro',Arial,sans-serif;line-height:1.55;letter-spacing:0;display:grid;gap:10px;padding:16px;border:1px solid #19141455;border-radius:12px;margin:12px 0;min-width:0}.sp-library input,.sp-library select{max-width:100%;min-width:0;font:inherit}.sp-library label{display:flex;align-items:start;gap:8px}.sp-library input[type=checkbox]{width:auto}.sp-library button,.sp-card-play,#sp-use{font:600 14px/1.5 'Be Vietnam Pro',Arial,sans-serif;background:#191414;color:#cdf564;border:0;border-radius:8px;padding:10px;cursor:pointer;letter-spacing:0}.sp-mini{position:fixed;bottom:12px;left:50%;transform:translateX(-50%);width:min(720px,calc(100% - 24px));z-index:80;background:#191414;color:#f5f5f0;border:1px solid #cdf564;border-radius:16px;padding:12px;display:flex;align-items:center;gap:12px;box-shadow:0 8px 28px #0004;font:400 13px/1.5 'Be Vietnam Pro',Arial,sans-serif;letter-spacing:0}.sp-mini[hidden]{display:none}.sp-mini div{flex:1;min-width:0;overflow-wrap:anywhere}.sp-mini small{display:block;color:#cdf564}.sp-mini audio{width:min(310px,100%);min-width:0}.sp-mini button{background:transparent;color:white;border:0;font-size:24px;cursor:pointer}.sp-active{padding-bottom:130px}.sp-evidence{background:#9bf0e1;color:#191414}@media(max-width:599px){.sp-mini{flex-wrap:wrap}.sp-mini audio{order:3;width:100%}.sp-active{padding-bottom:180px}}
+
+/* 072: dialog close UX refinement */
+#audio{position:relative;padding:56px 24px 32px}
+#audio form[method=dialog]{position:absolute;top:14px;right:14px;margin:0;z-index:3}
+#audio .close{float:none;display:grid;place-items:center;width:34px;height:34px;font-size:18px;line-height:1;background:#f5f5f0;border:1px solid #19141422;color:#191414;box-shadow:0 1px 0 #19141412}
+#audio h2{margin-top:0;padding-right:44px}
+.sp-library h3{line-height:1.35;letter-spacing:0;word-spacing:.02em}
+@media(max-width:599px){#audio{padding:52px 16px 24px}#audio form[method=dialog]{top:12px;right:12px}}
+
+/* 073: stationary close control; only the inner panel scrolls. */
+#audio{overflow:visible;padding:0;max-height:none;width:min(488px,calc(100% - 76px));border-radius:20px;background:transparent}
+#audio .sp-dialog-body{background:var(--paper);color:var(--black);border-radius:20px;padding:24px;max-height:82dvh;overflow:auto;overscroll-behavior:contain;outline:none}
+#audio form.sp-dialog-close{position:absolute;top:0;right:-40px;margin:0;z-index:5}
+#audio .sp-dialog-close .close{width:32px;height:32px;background:var(--paper);border:1px solid #19141433}
+#audio .sp-dialog-close .close:hover{background:var(--citric)}
+@media(max-width:599px){#audio{width:calc(100% - 48px)}#audio .sp-dialog-body{padding:16px;max-height:78dvh}#audio form.sp-dialog-close{top:-36px;right:0}}
+
+/* 074: viewport-centered top-layer dialog, independent of document scroll. */
+#audio{position:fixed;inset:0;margin:auto;width:min(488px,calc(100% - 88px));height:fit-content;max-height:none;overflow:visible;padding:0;background:transparent}
+#audio .sp-dialog-body{width:100%;max-height:80vh;max-height:80dvh;overflow:auto}
+#audio form.sp-dialog-close{top:0;right:-40px}
+@media(max-width:599px){#audio{width:calc(100% - 40px)}#audio .sp-dialog-body{max-height:76vh;max-height:76dvh}#audio form.sp-dialog-close{top:-38px;right:0}}

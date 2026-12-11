@@ -1,0 +1,12 @@
+{
+  "experiment": "EXP–F",
+  "case": "SA–08",
+  "selected": "02",
+  "reflection_original": "chữ đang bị sát nhau, làm che mất dấu",
+  "clarification_original": [
+    "không cần cách quá xa nhưng phải cân đối",
+    "cách dòng chứ không phải cách kí tự"
+  ],
+  "refinement": "leading only; same conditions across variants",
+  "status": "selected for refinement; revised leading not yet approved"
+}

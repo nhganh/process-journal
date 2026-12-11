@@ -1,0 +1,11 @@
+﻿id,candidate,status,recording_location,recording_date,recordist,source_url,rights,transcription,start_s,end_s,f0_hz,rms_dbfs,duration_s
+SA–01,"Xôi lạc, bánh khúc",candidate_unverified,,,,,,,,,,,
+SA–02,Bánh mì nóng,candidate_unverified,,,,,,,,,,,
+SA–03,Bánh bao nóng,candidate_unverified,,,,,,,,,,,
+SA–04,Bánh đa kê,candidate_unverified,,,,,,,,,,,
+SA–05,Tào phớ,candidate_unverified,,,,,,,,,,,
+SA–06,Dừa Bến Tre,catalogue_metadata_located_audio_unverified,"Khâm Thiên, Hà Nội",2017,,https://www.digitizingvietnam.com/en/our-collections/vietnam-sound/street-cries-vietnam,,,,,,,
+SA–07,Chè sen,candidate_unverified,,,,,,,,,,,
+SA–08,Đồng nát,candidate_unverified,,,,,,,,,,,
+SA–09,"Mài dao, mài kéo",candidate_unverified,,,,,,,,,,,
+SA–10,Đổi xoong nồi,candidate_unverified,,,,,,,,,,,

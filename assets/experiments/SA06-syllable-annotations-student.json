@@ -1,0 +1,36 @@
+{
+  "schema_version": 1,
+  "source": "A01 / SA–06",
+  "annotation_status": "user-marked; not independently validated",
+  "rms_method": "overlap-weighted power of 100 ms whole-signal bins",
+  "mapping": "proposed relative visual mapping",
+  "syllables": [
+    {
+      "syllable": "Ai",
+      "start_s": 2.67,
+      "end_s": 2.81,
+      "duration_s": 0.14000000000000012,
+      "approx_rms_dbfs": -19.56972671485834,
+      "width_pct": 140,
+      "weight": 800
+    },
+    {
+      "syllable": "dừa",
+      "start_s": 2.81,
+      "end_s": 2.84,
+      "duration_s": 0.029999999999999805,
+      "approx_rms_dbfs": -27.373000000000005,
+      "width_pct": 85,
+      "weight": 400
+    },
+    {
+      "syllable": "xiêm",
+      "start_s": 2.85,
+      "end_s": 2.87,
+      "duration_s": 0.020000000000000018,
+      "approx_rms_dbfs": -27.373000000000005,
+      "width_pct": 80,
+      "weight": 400
+    }
+  ]
+}

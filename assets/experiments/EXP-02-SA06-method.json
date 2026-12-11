@@ -1,0 +1,18 @@
+{
+  "audio_id": "A01",
+  "source": "assets/private-audio/A01.mp3",
+  "duration_s": 26.447528344671202,
+  "sample_rate": 44100,
+  "spectrogram": {
+    "window": "hann",
+    "nperseg": 1024,
+    "hop": 256,
+    "display_max_hz": 8000,
+    "reference": "maximum magnitude bin"
+  },
+  "rms_window_ms": 100,
+  "syllable_boundaries": null,
+  "pitch_measurements": null,
+  "student_reflection": null,
+  "public_reuse_verified": false
+}
