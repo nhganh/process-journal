@@ -13,7 +13,7 @@ html:not([lang=en]) .en-gloss{display:none!important}
 
 .folder .front>small:last-child{margin-top:auto}
 @container (max-width:200px){
-  .folders .folder .front>small{font-size:5.25cqw;white-space:nowrap}
+  .projects .folders .folder .front>small{font-size:min(8px,5.25cqw);white-space:nowrap}
   .folders .folder.fmp .front strong .en-gloss-folder{font-size:5.4cqw;line-height:1.22}
 }
 /* 076: folder card gloss cleanup + safer title wrapping. */
