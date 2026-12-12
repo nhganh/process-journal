@@ -1,0 +1,11 @@
+.cj-editorial .study-pair{display:grid;grid-template-columns:minmax(0,30%) minmax(0,1fr);align-items:start;gap:16px;margin:20px 0;container-type:inline-size}
+.cj-editorial .study-pair>*{box-sizing:border-box;min-width:0;border:1px solid currentColor;border-radius:16px;padding:clamp(16px,2.5cqw,26px);margin:0;overflow-wrap:anywhere}
+.cj-editorial .study-pair .sourceplate{padding:16px;display:grid;gap:12px;justify-items:start}
+.study-pair .sourceplate>a:has(img){width:100%}
+.cj-editorial .study-pair .sourceplate img{max-height:215px;border-radius:0}
+.study-pair .sourceplate .cj-chip{white-space:normal;font:11px/1.45 var(--mono);padding:7px 9px}
+.study-pair .sourceplate :is(p,figcaption,a){margin:0;font-size:14px;line-height:1.45}
+.study-pair .study-text h3{margin:0 0 16px;font-size:clamp(21px,2.7cqw,28px);line-height:1.2}
+.study-pair .study-text p{margin:0;line-height:1.6}
+.study-pair .study-text small{display:block;border-top:1px solid #8886;padding-top:16px;margin-top:20px;font:13px/1.5 var(--mono)}
+@container(max-width:610px){.cj-editorial .study-pair>*{grid-column:1/-1;width:100%}.cj-editorial .study-pair .sourceplate img{max-height:200px}}
