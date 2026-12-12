@@ -11,6 +11,11 @@ html:not([lang=en]) .en-gloss{display:none!important}
 .sp-library .en-gloss,.sa-panel .en-gloss{font-size:12px;margin:0}
 @media(max-width:599px){.project-hero h1 .en-gloss-hero{font-size:.18em}.en-gloss-crumb{display:block}.folder .front strong .en-gloss-folder{font-size:.36em}}
 
+.folder .front>small:last-child{margin-top:auto}
+@container (max-width:200px){
+  .folders .folder .front>small{font-size:5.25cqw;white-space:nowrap}
+  .folders .folder.fmp .front strong .en-gloss-folder{font-size:5.4cqw;line-height:1.22}
+}
 /* 076: folder card gloss cleanup + safer title wrapping. */
 .folder .front{overflow:hidden}
 .folder .front strong{display:block;max-width:100%;overflow-wrap:anywhere;word-break:normal}
@@ -21,11 +26,11 @@ html:not([lang=en]) .en-gloss{display:none!important}
 :where(h1,h2,h3,h4,h5,h6,.en-gloss,.chapter-tile h3,.folder .front small){text-wrap:balance;word-break:normal}
 :where(p,li,figcaption,dd,blockquote){text-wrap:pretty;orphans:2;widows:2}
 @media(max-width:599px){
-.folder.fmp .front{padding:5.5cqw 7cqw;gap:2cqw;justify-content:flex-start}
-.folder.fmp .front strong{font-size:10.5cqw;line-height:1.22;letter-spacing:0;overflow-wrap:normal}
+.folders .folder .front{padding:5.5cqw 7cqw;gap:2cqw;justify-content:flex-start}
+.folders .folder .front strong{font-size:10.5cqw;line-height:1.22;letter-spacing:0;overflow-wrap:normal}
 .folder.fmp .front strong .en-gloss-folder{font-size:clamp(9px,4.6cqw,13px);line-height:1.35;margin:.35em 0 0;text-wrap:balance}
-.folder.fmp .front small{font-size:clamp(8px,3.8cqw,11px);line-height:1.25}
-.folder.fmp .front>small:last-child{margin-top:auto}
+.folders .folder .front small{font-size:clamp(8px,3.8cqw,11px);line-height:1.25}
+
 .project-hero.fmp{display:grid;grid-template-columns:minmax(0,1fr) minmax(0, .42fr);gap:14px 12px;align-items:center;min-height:0;padding:20px;aspect-ratio:auto}
 .project-hero.fmp .hero-meta,.project-hero.fmp h1,.project-hero.fmp .hero-foot{grid-column:1/-1;position:static;max-width:100%}
 .project-hero.fmp h1{font-size:clamp(32px,14cqw,72px);line-height:1.18;letter-spacing:0;word-spacing:.025em;overflow-wrap:normal}
