@@ -9,3 +9,17 @@
 .study-pair .study-text p{margin:0;line-height:1.6}
 .study-pair .study-text small{display:block;border-top:1px solid #8886;padding-top:16px;margin-top:20px;font:13px/1.5 var(--mono)}
 @container(max-width:610px){.cj-editorial .study-pair>*{grid-column:1/-1;width:100%}.cj-editorial .study-pair .sourceplate img{max-height:200px}}
+
+/* Keep the source and its commentary visually connected. */
+.study-pair{--accent:var(--aqua)}
+.study-pair.lime{--accent:var(--citric)}
+.study-pair.rose{--accent:#ffaddc}
+.study-pair.lilac{--accent:#c9baff}
+.study-pair.peach{--accent:#ffb4a8}
+.cj-editorial .study-pair>*{color:#191414}
+.cj-editorial .study-pair .sourceplate{background:var(--accent)}
+.cj-editorial .study-pair .study-text{background:color-mix(in srgb,var(--accent) 25%,white)}
+.cj-editorial .study-pair .cj-chip{background:#191414;color:var(--accent)}
+.cj-editorial .study-pair .study-text small{color:#393236;border-color:#19141440}
+html[data-view=reading] .study-pair .sourceplate{background:color-mix(in srgb,var(--accent) 45%,white)}
+html[data-view=reading] .study-pair .study-text{background:var(--paper)}
