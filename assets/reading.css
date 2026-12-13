@@ -32,3 +32,28 @@ body:has(dialog[open]) .return-reading{display:none}
 .return-reading{font-size:13px;padding:12px 10px;left:8px}
 .cj-editorial .masterplate>a{font-size:14px;padding:8px 10px}
 }
+
+/* Keep a nested evidence grid on the entire content track. */
+.cj-pair > :only-child, .cj-pair > .pj138-grid { grid-column:1 / -1; min-width:0 }
+.cj-editorial .pj138-grid { width:100%; max-width:none; align-items:stretch; min-width:0 }
+.pj138-grid.pj138-three { grid-template-columns:repeat(3,minmax(0,1fr)) }
+.pj138-grid > .cj-evidence { display:flex; flex-direction:column; min-width:0; gap:14px }
+.pj138-grid > .cj-evidence > img[src*="af-study-"] {
+  display:block; width:100% !important; height:auto; aspect-ratio:129 / 198;
+  object-fit:contain; max-height:490px; margin:0 auto !important;
+}
+.pj138-grid > .cj-evidence > figcaption { align-content:start; min-width:0; margin:0 }
+.pj138-grid > .cj-evidence > figcaption small { min-height:36px }
+.cj-editorial .pj138-grid :is(h2,h3) { font-size:clamp(17px,1.5vw,23px); line-height:1.23; margin:0 }
+.cj-editorial :is(h2,h3,h4), .pj138-grid :is(h2,h3), article[id^="IMG-"] h2 {
+  overflow-wrap:normal; word-break:normal; hyphens:none; text-wrap:balance;
+}
+main > section:has(> article[id^="IMG-"]) { grid-template-columns:repeat(3,minmax(0,1fr)) }
+main:has(> section > article[id^="IMG-"]) > section[id] { display:block; overflow-wrap:anywhere }
+@media(max-width:1023px){
+  .pj138-grid.pj138-three, main > section:has(> article[id^="IMG-"]) {grid-template-columns:repeat(2,minmax(0,1fr))}
+}
+@media(max-width:650px){
+  .pj138-grid.pj138-three, main > section:has(> article[id^="IMG-"]) {grid-template-columns:minmax(0,1fr)}
+  .pj138-grid > .cj-evidence > figcaption small { min-height:0 }
+}
