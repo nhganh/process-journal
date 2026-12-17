@@ -23,3 +23,16 @@ document.addEventListener('play', event => {
     if (media !== active && !media.paused) media.pause();
   });
 }, true);
+
+document.querySelectorAll('.retired-illustration[data-retired-credit]').forEach(note => {
+  const link = note.querySelector('a[href="visual-credits.html"]');
+  if (link) link.setAttribute("href", "visual-credits.html#" + note.dataset.retiredCredit);
+});
+
+// Keep links out of fixed artwork grids and decorative, low-opacity layers.
+document.querySelectorAll('.o-art, :is(.pj105-spread, .pj108-cover, .pj109-spread, .p-spread, .s-spread, .t-spread, .u-spread)').forEach(art => {
+  const notes = art.querySelectorAll('.retired-illustration');
+  if (!notes.length) return;
+  art.after(...notes);
+  art.querySelectorAll('.p-objects:empty, .pj108-objects:empty, .t-motif:empty').forEach(slot => slot.hidden = true);
+});
