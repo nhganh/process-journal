@@ -58,3 +58,48 @@ html[lang=vi] .cj-hero:has(.cj-hero-art[data-kind=idea-sticker]) h1{max-width:no
     font-size:13px;line-height:1.3;white-space:nowrap;text-align:center;
   }
 }
+
+/* Keep historical credits readable when they replace an image. */
+.cj-hero-art[data-kind="portrait"]:empty { display: none !important; }
+.cj-hero:has(> .cj-hero-art[data-kind="portrait"]:empty) {
+  aspect-ratio: auto;
+  min-height: 0;
+  display: flex;
+  flex-direction: column;
+  gap: 1.5rem;
+  padding: clamp(1rem, 3vw, 3rem);
+}
+.cj-hero:has(> .cj-hero-art[data-kind="portrait"]:empty) > :is(h1,.cj-hero-meta,.cj-hero-foot) {
+  position: static;
+  width: auto;
+  margin: 0;
+}
+.pj104-lower > .retired-illustration { grid-column: span 4; }
+.pj104-case .pj104-lower:has(> .retired-illustration) { min-height: 0; }
+.sp-poster:has(.sp-visual > .retired-illustration:only-child),
+.sp-visual:has(> .retired-illustration:only-child) { aspect-ratio: auto; }
+.sp-visual > .retired-illustration { margin: .4rem; }
+@media (max-width: 760px) {
+  .pj104-lower > .retired-illustration { grid-column: 1 / -1; }
+}
+:is(.p-objects, .pj108-objects, .t-motif)[hidden] { display: none !important; }
+@media (max-width: 760px) {
+  .pj119-viewer .pj119-controls {
+    overflow: clip; /* WebKit can include long native option text in scroll bounds. */
+    min-width: 0;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+  .pj119-viewer .pj119-controls > * {
+    min-width: 0;
+    max-width: 100%;
+    overflow-wrap: anywhere;
+  }
+}
+@media (max-width: 760px) {
+  .pj119-viewer .pj119-controls select {
+    width: 100%;
+    min-width: 0;
+    box-sizing: border-box;
+    text-overflow: ellipsis;
+  }
+}
